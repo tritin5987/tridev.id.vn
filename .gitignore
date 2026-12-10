@@ -1,2 +1,5 @@
 # Demo folder (experiments & anti-slop showcase)
 demo/
+
+# Local Agent context file (not pushed to GitHub)
+AGENTS.md
